@@ -1,0 +1,27 @@
+# Reel Expert Skills FREE — .gitignore
+
+# Render jobs / working output (never commit user videos or job folders)
+job/
+jobs/
+*.mp4
+!preview/*.gif
+
+# Full demo reels are attached to the GitHub Release instead of git.
+# Preview GIFs and cover images in preview/ ARE committed.
+preview/*.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# First-run model downloads
+*.onnx
+models/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
