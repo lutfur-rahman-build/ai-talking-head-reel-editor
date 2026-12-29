@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Reel Expert Skills — FREE AI reel editor skill" width="100%">
 </p>
 
-# Reel Expert Skills — FREE AI Reel Editor Skill for Claude Code & AI Agents
+# AI Talking Head Reel Editor — FREE AI Reel Editor Skill for Claude Code & AI Agents
 
 **Reel Expert Skills** is a **free video editing skill** that turns a raw
 **talking head video to reel** — a finished, ready-to-post vertical
@@ -24,7 +24,7 @@ effects and music ducking. English and Banglish work too.
 | Bangla reel | English reel |
 | --- | --- |
 | ![Bangla preview](preview/bangla-preview.gif) | ![English preview](preview/english-preview.gif) |
-| [▶ Full Bangla reel (MP4)](preview/bangla-full-reel.mp4) | [▶ English 15s reel (MP4)](preview/english-15s-reel.mp4) |
+| Full Bangla reel MP4 — see Releases | English 15s reel MP4 — see Releases |
 
 Cover images for both demos are in the [`preview/`](preview/) folder.
 
@@ -106,7 +106,7 @@ First-time setup (Python, ffmpeg, first-run downloads) is in
 ## Folder map
 
 ```text
-reel-expert-skills-free/
+ai-talking-head-reel-editor/
 ├── SKILL.md              <- master skill file. Point your agent here.
 ├── README.md             <- this file (English)
 ├── README-BN.md          <- Bangla guide
@@ -178,6 +178,16 @@ Setup trouble: [`docs/troubleshooting.md`](docs/troubleshooting.md)
 
 Full text: [LICENSE](LICENSE) (English + বাংলা summary).
 
+## Talking head reel editing
+
+Looking for a **talking-head reel skill**? This free **talking head reel
+editor** handles the whole **talking head reel editing** workflow for you:
+give the agent one raw talking-head clip and it returns a finished vertical
+reel with word-timed captions, B-roll, 3D props, sound effects and music.
+It is made for **talking head reels for Instagram**, YouTube Shorts and
+TikTok — the kind of **talking head video reels** creators post every day —
+in Bangla, English or Banglish, without manual timeline editing.
+
 ## Topics / tags
 
 `ai-reel-editor` · `claude-code-skill` · `ai-agent-skill` ·
@@ -189,3 +199,7 @@ Full text: [LICENSE](LICENSE) (English + বাংলা summary).
 
 *Reel Expert Skills — FREE edition (Kinetic Gold). Talking-head video →
 premium reel, with Bangla + English captions.*
+
+## Contributing
+
+Contributions are welcome — if you can make it better, open a pull request!
