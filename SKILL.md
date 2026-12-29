@@ -54,14 +54,6 @@ engine rejects anything except `--style kinetic`.
    `font.hero` to `engine/assets/fonts/BalooDa2-ExtraBold.ttf`,
    `heroWeight: 800`).
 
-## First step (always, before anything)
-
-Run `python tools/extract-assets.py` from the repo root. Icons,
-fonts, sounds and music ship as a `*binaries*.zip` in the root;
-this extracts them into place (engine/assets/props, sounds, sfx,
-music, fonts) and verifies them. If it prints "Assets ready",
-continue. Never edit without assets in place.
-
 ## Workflow
 
 Read `engine/SKILL.md` before first use. Setup: `docs/setup-windows.md`

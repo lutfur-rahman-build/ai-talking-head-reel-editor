@@ -2,14 +2,11 @@
 
 ধন্যবাদ! এটা ফ্রি সংস্করণ — একটাই স্টাইল: **Kinetic Gold**।
 
-## ৪ ধাপে শুরু
+## ৩ ধাপে শুরু
 1. এই ফোল্ডারটা unzip করে যেমন আছে তেমন রাখুন।
-2. প্রথমে assets বসান: ফোল্ডারে terminal খুলে চালান
-   `python tools/extract-assets.py` — icon/font/sound/music
-   zip থেকে ঠিক জায়গায় বসে যাবে। "Assets ready" দেখলে ঠিক আছে।
-3. আপনার AI agent খুলুন (Claude Code / code execution-সহ Claude app /
+2. আপনার AI agent খুলুন (Claude Code / code execution-সহ Claude app /
    shell চালাতে পারে এমন agent)।
-4. Agent-কে বলুন: **"এই ফোল্ডারের SKILL.md পড়ে follow করো। আমার
+3. Agent-কে বলুন: **"এই ফোল্ডারের SKILL.md পড়ে follow করো। আমার
    ভিডিও: my-video.mp4"**
 
 ## কী পাবেন

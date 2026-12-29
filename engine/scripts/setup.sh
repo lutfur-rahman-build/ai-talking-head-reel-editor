@@ -2,8 +2,6 @@
 # One-time setup. Safe to run again. Works on Linux, macOS and Windows (Git Bash).
 set -e
 cd "$(dirname "$0")/.."
-# Binary assets ship as a zip in the repo root; extract them into place.
-[ -f ../tools/extract-assets.py ] && python3 ../tools/extract-assets.py || true
 command -v ffmpeg >/dev/null || { echo "ffmpeg is missing. Install it (apt install ffmpeg / brew install ffmpeg / winget install ffmpeg)"; exit 1; }
 python3 -c "" 2>/dev/null || { python -c "import sys; sys.exit(sys.version_info < (3, 9))" 2>/dev/null || { echo "Python 3.9 or newer is missing. Install it from python.org"; exit 1; }; python3() { python "$@"; }; echo "note: this computer has no python3 command, so type python instead"; }
 PIP="python3 -m pip install -q"; python3 -m pip install --help 2>/dev/null | grep -q break-system-packages && PIP="$PIP --break-system-packages"

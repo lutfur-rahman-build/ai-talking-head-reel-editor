@@ -73,17 +73,14 @@ Every edit follows the same B-roll rule, so graphic beats never look flat:
    captions. The frame stays clean: speaker or B-roll, hero text, and a
    prop only when it helps.
 
-## Quickstart (Windows & Mac — 4 steps)
+## Quickstart (Windows & Mac — 3 steps)
 
 1. **Download and unzip** this repo (green **Code** button → **Download
    ZIP**, or the release ZIP), keeping the folder structure as-is.
-2. **Extract the bundled assets** (icons, fonts, sounds, music ship
-   as a zip in the root): `python tools/extract-assets.py`
-   It puts every file in place and prints "Assets ready".
-3. **Open your AI agent** — Claude Code, the Claude app with code
+2. **Open your AI agent** — Claude Code, the Claude app with code
    execution, or another agent that can run shell commands and view
    images — in the unzipped folder.
-4. **Point it at the skill and your video:**
+3. **Point it at the skill and your video:**
 
    > Read `SKILL.md` in this folder and follow it. Here is my video:
    > `my-video.mp4`
