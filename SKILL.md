@@ -1,5 +1,5 @@
 ---
-name: reel-expert-skills-free
+name: ai-talking-head-reel-editor
 description: FREE edition — one style only, Kinetic Gold. Turns a talking-head video into a finished 1080x1920 reel with word-timed Bangla captions (Baloo Da 2), gold gradient hero text, B-roll image with motion behind/between text, 3D props, maps, SFX and music. Use when the user asks to edit a talking video into a reel, in Bangla/English/Banglish.
 ---
 <!-- built-by: github.com/lutfur-rahman-build | free-final | fp:acb0d351b895cc79 -->
@@ -56,7 +56,7 @@ engine rejects anything except `--style kinetic`.
 
 ## Workflow
 
-Read `engine/SKILL.md` before first use. Setup: `docs/setup-windows.md`
+Read `engine/ENGINE.md` before first use. Setup: `docs/setup-windows.md`
 or `docs/setup-mac.md` (venv-first, ~1 GB first-run downloads; the
 speaker matte model downloads at setup, it is not bundled).
 First cut:

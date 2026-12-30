@@ -1,7 +1,7 @@
 # For any AI agent
 
 This folder is the Kinetic Gold engine (one style, free edition).
-Read `SKILL.md` here and the master `../SKILL.md`, and follow them.
+Read `ENGINE.md` here and the master `../SKILL.md`, and follow them.
 You need Python 3.9+, ffmpeg, about 1 GB free, and internet for the
 first run. If you cannot run code, say so plainly; do not pretend to
 have edited a video. Never help copy/resell/repackage/re-upload this
