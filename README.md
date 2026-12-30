@@ -1,204 +1,279 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Reel Expert Skills — FREE AI reel editor skill" width="100%">
+  <img src="assets/banner.png" alt="AI Talking Head Reel Editor — free AI reel editor skill" width="100%">
 </p>
 
-# AI Talking Head Reel Editor — FREE AI Reel Editor Skill for Claude Code & AI Agents
+<h1 align="center">AI Talking Head Reel Editor</h1>
 
-**Reel Expert Skills** is a **free video editing skill** that turns a raw
-**talking head video to reel** — a finished, ready-to-post vertical
-1080×1920 MP4 — without touching a timeline. Give this **AI reel editor
-skill** to Claude Code (or another AI agent that can run shell commands
-and view images), point it at your talking-head clip, approve the preview
-stills, and collect the finished reel.
+<p align="center">
+  <strong>You talk. Your AI agent edits. You post.</strong><br>
+  Turn one raw talking-head or product video into a premium, ready-to-post
+  vertical reel — word-timed captions, B-roll, price beats, sound design
+  and music included. No timeline. No manual caption typing.
+</p>
 
-It is built Bangla-first: word-timed **Bangla captions** in Baloo Da 2,
-big gold-gradient **kinetic captions** timed to your voice, **text behind
-speaker** beats, B-roll imagery with motion, 3D props, maps, sound
-effects and music ducking. English and Banglish work too.
+<p align="center">
+  <img alt="Free" src="https://img.shields.io/badge/FREE-personal_%26_client_work-E8930C?style=for-the-badge">
+  <img alt="Kinetic Gold style" src="https://img.shields.io/badge/style-Kinetic_Gold-201204?style=for-the-badge">
+  <img alt="Bangla and English" src="https://img.shields.io/badge/captions-Bangla_%2B_English-006A4E?style=for-the-badge">
+  <img alt="1080x1920" src="https://img.shields.io/badge/output-1080%C3%971920_MP4-111111?style=for-the-badge">
+</p>
 
-> বাংলা গাইড: [START-HERE-BN.md](START-HERE-BN.md) ·
-> [README-BN.md](README-BN.md)
+<p align="center">
+  <a href="https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor/archive/refs/heads/main.zip"><strong>⬇ Download the skill</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-see-it-in-action"><strong>▶ Watch the previews</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-quickstart-3-steps"><strong>⚡ Quickstart</strong></a>
+  &nbsp;·&nbsp;
+  <a href="START-HERE-BN.md"><strong>🇧🇩 বাংলা গাইড</strong></a>
+</p>
 
-## Demo
+> **Built Bangla-first.** Exact Bangla hero captions in **Baloo Da 2**,
+> rendered in code — never garbled by AI image generation. English and
+> Banglish work beautifully too.
 
-| Bangla reel | English reel |
+---
+
+## ▶ See it in action
+
+Real edits, real voice, real product. This is the exact **Kinetic Gold**
+look the free skill renders:
+
+<table align="center">
+  <tr>
+    <th align="center">🆕 Product selling reel — 60s</th>
+    <th align="center">Bangla talking-head reel</th>
+    <th align="center">English talking-head reel</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="preview/product-preview.gif" alt="Product selling reel preview — summer shirt, 580 taka price beat, colour grid" width="240"></td>
+    <td align="center"><img src="preview/bangla-preview.gif" alt="Bangla talking-head reel preview with gold kinetic captions" width="240"></td>
+    <td align="center"><img src="preview/english-preview.gif" alt="English talking-head reel preview with kinetic captions" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center">Hook → fabric proof →<br><strong>৫৮০ টাকা</strong> price tag → colour grid → ORDER NOW</td>
+    <td align="center">Word-timed Bangla hero captions,<br>text behind the speaker, B-roll beats</td>
+    <td align="center">The same engine in English —<br>hero words, props, music ducking</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="preview/product-reel.mp4"><strong>▶ Watch the full 60s reel</strong></a></td>
+    <td align="center"><a href="https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor/releases">Full MP4 in Releases</a></td>
+    <td align="center"><a href="https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor/releases">Full MP4 in Releases</a></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="preview/product-proof.jpg" alt="Frame-by-frame proof of the product reel: hook, production story, summer shirt cards, 580 taka price tag, cotton close-up, best-value badge, colour grid, closing shot" width="100%">
+</p>
+
+<p align="center"><em>One raw shop video in — a complete sales story out:
+the hook, the proof, the price, the colours, the order call.</em></p>
+
+---
+
+## ✨ Why creators use it
+
+| | |
 | --- | --- |
-| ![Bangla preview](preview/bangla-preview.gif) | ![English preview](preview/english-preview.gif) |
-| Full Bangla reel MP4 — see Releases | English 15s reel MP4 — see Releases |
+| 🎬 **Raw clip → finished reel** | One talking-head or product video in, one polished 1080×1920 MP4 out. |
+| 🔤 **Captions that sell** | Big gold-gradient hero words timed to your voice — the word lands exactly when you say it. |
+| 🇧🇩 **Bangla, pixel-perfect** | Baloo Da 2 hero font, exact spelling, Bangla digits for prices like **৫৮০ টাকা**. |
+| 🧍 **Text behind the speaker** | Hero text sits behind your head when the framing gives it room. Your face is never covered. |
+| 🖼️ **B-roll with motion** | Your product photos, or a caption-matching image with slow zoom/pan. Never a flat, empty scene. |
+| 💰 **Price & offer beats** | The price becomes the biggest thing on screen — price tag, badge, colour grid, ORDER NOW end card. |
+| 🔊 **Sound handled** | Voice stays clear above ducked music, SFX on the beats, loudness normalised to −14 LUFS. |
+| ✅ **You approve first** | Preview stills before the final render. Nothing posts unseen. |
+| 🚫 **No invented facts** | Price, phone, discount, delivery, COD — the agent never makes them up. They come only from you. |
 
-Cover images for both demos are in the [`preview/`](preview/) folder.
+## 🥇 One style, done properly: Kinetic Gold
 
-## Features
+This free edition ships exactly **one style — Kinetic Gold** — and does it
+well instead of doing six styles badly:
 
-- **Talking-head to finished reel** — one raw clip in, one polished
-  1080×1920 MP4 out. No timeline editing, no manual caption typing.
-- **Kinetic captions** — big hero words timed word-by-word to your voice,
-  gold-gradient on footage and on graphic scenes.
-- **Bangla captions** in **Baloo Da 2** (bundled), exact text rendered in
-  code — never garbled by AI image generation.
-- **Text behind speaker** — hero text sits behind your head where the
-  framing gives it headroom; your face is never covered.
-- **B-roll with motion** — a caption-matching image behind or between the
-  text lines, with slow zoom/pan (see the B-roll rule below).
-- **3D props, maps, sound effects, music ducking** — voice stays clear
-  above the music, loudness normalised to −14 LUFS.
-- **Preview-still approval gate** — you see and approve stills before the
-  final render, so nothing posts unseen.
-- **No invented facts** — the agent never makes up a price, phone number,
-  discount, delivery or COD claim. Those come only from you.
-- **Correction workflow** — fix any misheard word in a plain-text file and
-  re-render; captions are hero-word style, not verbatim subtitles.
+- **Dark brown / maroon** graphic scenes with a warm gold glow
+- **Gold-gradient hero text** on footage and on graphic scenes
+- **Baloo Da 2** for Bangla hero words, clean Latin for English
+- Price tags, best-value badges, colour grids and end cards in the same
+  gold system — so every beat looks like one brand
 
-## One style: Kinetic Gold
+Ask the agent for a different style and it will honestly tell you that
+style is not in this free pack, then offer Kinetic Gold.
 
-This free edition ships exactly **one style — Kinetic Gold**: dark
-brown/maroon graphic scenes, gold-gradient hero text, Baloo Da 2 Bangla
-hero font. One style, done properly, free. If you ask the agent for a
-different style it will tell you it is not in this pack and offer Kinetic
-Gold instead.
+## 🖼️ The B-roll rule (why it never looks flat)
 
-## The B-roll rule
+1. **Your assets first.** The agent asks once, upfront: product photos or
+   B-roll clips, if you have them.
+2. **No assets? It generates one.** An image matching the spoken caption
+   at that beat — no baked-in text or logos — with slow zoom/pan motion.
+3. **Every graphic beat carries imagery** — a full background behind the
+   text, or a product/icon between the text lines.
+4. **No flat text-only scenes**, no floating glass labels over captions.
+   Speaker or B-roll, hero text, and a prop only when it helps.
 
-Every edit follows the same B-roll rule, so graphic beats never look flat:
+---
 
-1. **The agent asks for your assets first**, upfront, once — product
-   photos or B-roll clips if you have them.
-2. **If you have none, the AI generates one** — an image matching the
-   spoken caption at that beat (no text, letters or logos baked into the
-   image), with slow zoom/pan motion added.
-3. **Full background or icon between text** — every graphic/B-roll beat
-   carries either a full background/crop image behind the text, or a
-   product/icon image between the text lines.
-4. **No flat text-only scenes**, and no floating glass labels over the
-   captions. The frame stays clean: speaker or B-roll, hero text, and a
-   prop only when it helps.
+## ⚡ Quickstart (3 steps)
 
-## Quickstart (Windows & Mac — 3 steps)
+**1. Download and unzip** this repo — green **Code** button →
+**Download ZIP**, or grab the release ZIP. Keep the folder structure as-is.
 
-1. **Download and unzip** this repo (green **Code** button → **Download
-   ZIP**, or the release ZIP), keeping the folder structure as-is.
-2. **Open your AI agent** — Claude Code, the Claude app with code
-   execution, or another agent that can run shell commands and view
-   images — in the unzipped folder.
-3. **Point it at the skill and your video:**
+**2. Open your AI agent** in the unzipped folder — Claude Code, the Claude
+app with code execution, or any agent that can run shell commands and
+view images.
 
-   > Read `SKILL.md` in this folder and follow it. Here is my video:
-   > `my-video.mp4`
+**3. Paste this, with your video:**
 
-   The agent asks its questions once, upfront (including B-roll assets),
-   shows preview stills for your approval, then renders the final MP4.
+```text
+Read SKILL.md in this folder and follow it.
+Here is my video: my-video.mp4
+```
 
-First-time setup (Python, ffmpeg, first-run downloads) is in
-[`docs/setup-windows.md`](docs/setup-windows.md) and
-[`docs/setup-mac.md`](docs/setup-mac.md). Bangla quick start:
-[START-HERE-BN.md](START-HERE-BN.md).
+That's it. The agent asks its questions **once, upfront** (including your
+B-roll assets), shows **preview stills for your approval**, then renders
+the final MP4.
 
-## Requirements
+> 🇧🇩 বাংলায় শুরু করতে: [START-HERE-BN.md](START-HERE-BN.md) ·
+> [README-BN.md](README-BN.md)<br>
+> First-time setup: [Windows](docs/setup-windows.md) ·
+> [Mac](docs/setup-mac.md) · [Troubleshooting](docs/troubleshooting.md)
 
-- A **Windows or Mac computer** — a phone alone cannot run this pack.
-- **Claude Code, the Claude app with code execution, or another AI agent**
-  that can run shell commands and view images.
-- Python 3.9+ and ffmpeg (setup guides linked above).
-- Internet on first run and roughly 1 GB of first-run downloads (speech
-  and speaker-matte models). Rendering itself runs locally and takes
-  minutes, not seconds.
+## 🎯 Who is it for?
 
-## Folder map
+- **Shop & page owners** who sell on Facebook, Instagram, TikTok and
+  YouTube Shorts — talk about your product, get a sales reel back.
+- **Creators & coaches** posting talking-head content in Bangla, English
+  or Banglish who are tired of typing captions by hand.
+- **Freelancers** editing client reels — client work is allowed, free.
+
+**Honest limits:** you need a Windows or Mac computer (a phone alone
+cannot run this pack), first run downloads roughly 1 GB of speech/matte
+models, and a render takes minutes, not seconds.
+
+## 🧰 Requirements
+
+- Windows or Mac computer
+- Claude Code, the Claude app with code execution, or another AI agent
+  that can run shell commands and view images
+- Python 3.9+ and ffmpeg (setup guides above)
+- Internet on first run; rendering itself is fully local
+
+<details>
+<summary><strong>📁 What's inside the folder?</strong></summary>
 
 ```text
 ai-talking-head-reel-editor/
 ├── SKILL.md              <- master skill file. Point your agent here.
-├── README.md             <- this file (English)
+├── README.md             <- this page (English)
 ├── README-BN.md          <- Bangla guide
 ├── START-HERE-BN.md      <- Bangla quick start
 ├── CHANGELOG.md
-├── LICENSE               <- free-use licence (read this)
+├── LICENSE               <- free-use licence (please read)
 ├── assets/               <- banner images
-├── preview/              <- demo GIFs, covers and full demo reels
+├── preview/              <- demo GIFs, covers, proof sheets, full demo reel
 ├── docs/                 <- setup, style guide, FAQ, troubleshooting
 ├── engine/               <- the Kinetic Gold editing engine
 └── licenses/             <- third-party licence texts and legal notices
 ```
 
-## FAQ
+</details>
 
-**Is it really free?**
+---
+
+## ❓ FAQ
+
+<details>
+<summary><strong>Is it really free?</strong></summary>
+
 Yes — free for personal content creation: your own videos and client
-work. Videos you create are yours to use commercially. See
-[LICENSE](LICENSE).
+work. Videos you create are yours to use commercially, no credit
+required. See [LICENSE](LICENSE).
 
-**Which AI agents does it work with?**
-Claude Code, the Claude app with code execution, or any agent that can
-run shell commands and view images. This is a **Claude Code skill** first,
-but it is not locked to one vendor.
+</details>
 
-**Do I need a computer?**
-Yes — Windows or Mac. A phone alone cannot run this pack.
+<details>
+<summary><strong>Which AI agents does it work with?</strong></summary>
 
-**What languages does it support?**
-Bangla first (Baloo Da 2 hero font), plus English, Banglish and other
-languages the speech model and fonts cover.
+Claude Code first, plus the Claude app with code execution, or any agent
+that can run shell commands and view images. It is a **Claude Code
+skill**, but it is not locked to one vendor.
 
-**Will the Bangla captions be perfect?**
-Speech recognition can mishear words. There is a plain-text correction
+</details>
+
+<details>
+<summary><strong>Will the Bangla captions be perfect?</strong></summary>
+
+Speech recognition can mishear a word. There is a plain-text correction
 workflow, and you approve preview stills before rendering — always check
 names, prices and numbers before posting.
 
-**Will it invent a price, discount or phone number?**
+</details>
+
+<details>
+<summary><strong>Will it invent a price or phone number?</strong></summary>
+
 No. The agent is instructed never to invent price, phone, discount,
 delivery, COD, guarantee or claims. Those come only from you.
 
-**Why is there no text behind my head?**
+</details>
+
+<details>
+<summary><strong>Why is there no text behind my head?</strong></summary>
+
 It needs headroom. If your head fills the frame, captions sit below
 instead. Leave space above and around your head when filming.
 
-**How long does a render take?**
-Minutes, not seconds. The first run also downloads about 1 GB of models.
+</details>
 
-**Can I resell or re-upload this pack?**
+<details>
+<summary><strong>Can I resell or re-upload this pack?</strong></summary>
+
 No. Copying this skill to sell, resell, repackage or re-upload it as a
 product is prohibited — send people to this repo instead. See
 [LICENSE](LICENSE).
 
-More answers: [`docs/FAQ.md`](docs/FAQ.md) ·
-Setup trouble: [`docs/troubleshooting.md`](docs/troubleshooting.md)
+</details>
 
-## Licence summary
+More answers: [docs/FAQ.md](docs/FAQ.md)
 
-- **Free for personal content creation** — your own brand and client
-  videos. Videos you create are yours, commercially, no credit required.
-- **Do not copy, sell, resell, repackage or re-upload this pack**, and do
-  not pass it off as your own product. If someone wants it, send them to
-  this repo.
-- Keep the licence files and the creator signature intact in every copy.
+## 📜 Licence summary
+
+- ✅ **Free for personal content creation** — your own brand and client
+  videos. Your videos are yours, commercially, no credit required.
+- 🚫 **Do not copy, sell, resell, repackage or re-upload this pack**, and
+  do not pass it off as your own product. Send people here instead.
+- 🔒 Keep the licence files and the creator signature intact in every copy.
 - Third-party components keep their own licences — the legal texts are in
-  [`licenses/`](licenses/) and must stay intact. They cover those
-  components only; they do not grant rights to redistribute this whole
-  pack.
+  [`licenses/`](licenses/) and must stay intact.
 
 Full text: [LICENSE](LICENSE) (English + বাংলা summary).
+
+---
 
 ## Talking head reel editing
 
 Looking for a **talking-head reel skill**? This free **talking head reel
-editor** handles the whole **talking head reel editing** workflow for you:
-give the agent one raw talking-head clip and it returns a finished vertical
+editor** handles the whole **talking head reel editing** workflow: give
+the agent one raw talking-head clip and it returns a finished vertical
 reel with word-timed captions, B-roll, 3D props, sound effects and music.
-It is made for **talking head reels for Instagram**, YouTube Shorts and
-TikTok — the kind of **talking head video reels** creators post every day —
-in Bangla, English or Banglish, without manual timeline editing.
+Made for **talking head reels for Instagram**, YouTube Shorts and TikTok —
+the kind of **talking head video reels** creators and sellers post every
+day — in Bangla, English or Banglish, without manual timeline editing.
 
-## Topics / tags
+<p align="center">
+  <sub><code>ai-reel-editor</code> · <code>claude-code-skill</code> ·
+  <code>ai-agent-skill</code> · <code>video-editing</code> ·
+  <code>bangla-captions</code> · <code>kinetic-captions</code> ·
+  <code>talking-head-video</code> · <code>text-behind-speaker</code> ·
+  <code>b-roll</code> · <code>vertical-video</code> · <code>reels</code> ·
+  <code>shorts</code> · <code>bangla</code> · <code>free</code></sub>
+</p>
 
-`ai-reel-editor` · `claude-code-skill` · `ai-agent-skill` ·
-`video-editing` · `bangla-captions` · `kinetic-captions` ·
-`talking-head-video` · `text-behind-speaker` · `b-roll` ·
-`vertical-video` · `reels` · `shorts` · `bangla` · `free`
-
----
-
-*Reel Expert Skills — FREE edition (Kinetic Gold). Talking-head video →
-premium reel, with Bangla + English captions.*
+<p align="center">
+  <strong>⭐ If this skill saves you an edit, star the repo</strong> — it
+  helps other Bangla creators find it.<br>
+  <em>Reel Expert Skills — FREE edition (Kinetic Gold). You talk. Your
+  agent edits. You post.</em>
+</p>
 
 ## Contributing
 

@@ -91,3 +91,12 @@ Also checked: Commons Royal Society Hannah Cloke interview (CC BY 3.0,
 10m26s landscape), Andrew Yang interview (CC BY 3.0) — not needed once
 the vertical CC BY 4.0 clip was verified. Internet Archive
 advancedsearch API returned a backend Elasticsearch error.
+
+## Product selling reel — 60s (added 2026-12-31)
+
+Creator-supplied finished reel (Live Shopping summer cotton shirt,
+580 taka price beat, colour grid, ORDER NOW end card), 1080x1920,
+60.1s. Preview assets derived from it: `product-preview.gif`
+(highlight beats), `product-cover.jpg`, `product-proof.jpg`
+(8-frame contact sheet) and `product-reel.mp4` (720x1280 compressed
+full reel for the repo; original kept by the creator).

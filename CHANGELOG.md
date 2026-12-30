@@ -1,5 +1,12 @@
 # Changelog
 
+## Preview + homepage refresh — 2026-12-31
+- New flagship preview: 60s product selling reel (hook, fabric proof,
+  580 taka price tag, colour grid, ORDER NOW) — highlight GIF, cover,
+  8-frame proof sheet and compressed full MP4 in `preview/`.
+- README home page redesigned preview-first: three demo reels up top,
+  proof sheet, feature table, collapsible FAQ, clearer quickstart.
+
 ## Final FREE edition — 2026-12-29 (Kinetic Gold only)
 - One style only: Kinetic Gold (`--style kinetic --accent gold`),
   gold gradient hero text, Baloo Da 2 Bangla hero font.
